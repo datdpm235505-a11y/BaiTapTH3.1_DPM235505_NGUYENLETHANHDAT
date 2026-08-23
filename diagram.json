@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "author": "NGUYEN LE THANH DAT",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": -60.6, "left": -189.2, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -57, "left": 210.6, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -49.3, "left": -125, "attrs": {} }
+  ],
+  "connections": [
+    [ "pot1:GND", "bb1:8t.d", "", [ "$bb" ] ],
+    [ "pot1:SIG", "bb1:9t.d", "", [ "$bb" ] ],
+    [ "pot1:VCC", "bb1:10t.d", "", [ "$bb" ] ],
+    [ "bb1:1b.j", "uno:GND.2", "black", [ "v0", "h-38.4", "v67.2", "h585.6" ] ],
+    [ "bb1:tn.25", "uno:5V", "red", [ "v-0.1", "h59.2", "v192", "h192" ] ],
+    [ "pot1:GND", "bb1:1b.j", "black", [ "v19.2", "h-67.2" ] ],
+    [ "pot1:VCC", "bb1:tn.25", "red", [ "v19.2", "h8.8" ] ],
+    [ "pot1:SIG", "bb1:28t.b", "green", [ "v0" ] ],
+    [ "uno:A0", "bb1:28t.b", "green", [ "v28.7", "h71", "v-220.8", "h-393.6" ] ]
+  ],
+  "dependencies": {}
+}
